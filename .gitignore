@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.env
+
+# KRIA Security (Sensitive)
+.kria_master.key
+backend/caretaker_sessions/*.kria
+backend/caretaker_sessions/*.json
+backend/caretaker_sessions/*.md
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
